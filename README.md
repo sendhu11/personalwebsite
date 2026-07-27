@@ -25,7 +25,9 @@ I'm **Senthamil TG**, a B.Sc. Computer Science graduate passionate about Front-E
 - JavaScript
 - Git
 - GitHub
-
+- Docker
+- AWS
+  
 ## 📂 Project Structure
 
 ```
@@ -55,9 +57,9 @@ git clone https://github.com/sendhu11/portfolio.git
 
 ## 📬 Contact
 
-- 📧 Email: your-email@example.com
-- 💼 LinkedIn: https://linkedin.com/in/your-profile
-- 💻 GitHub: https://github.com/sendhu11
+- 📧 Email
+- 💼 LinkedIn
+- 💻 GitHub
 
 ---
 
